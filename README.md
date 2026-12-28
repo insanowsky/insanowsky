@@ -1,2 +1,8 @@
-<p align="center"><a href="https://atlanbot.com"><img src="atlan.svg" width="100%" alt="Atlan"></a></p>
-<p align="center">Social media automation · <a href="https://atlanbot.com">atlanbot.com</a></p>
+<p align="center">
+  <a href="https://atlanbot.com">
+    <picture>
+      <source media="(max-width: 600px)" srcset="terminal-s.svg">
+      <img src="terminal.svg" width="100%" alt="insanowsky, building Atlan: social media automation, atlanbot.com">
+    </picture>
+  </a>
+</p>
